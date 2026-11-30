@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="345" viewBox="0 0 880 345" role="img" aria-label="Terminal running neofetch for Attaqi Fadhil Arifianto, Informatics Engineering student at Politeknik Negeri Malang">
+  <title>attaqifa@github: neofetch</title>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#57f28b" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#57f28b" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="type1"><rect x="196" y="56" height="24" width="0">
+      <animate attributeName="width" begin="0.5s" dur="0.7s" fill="freeze" calcMode="discrete"
+        values="0;10;19;28;37;46;55;64;76;90"/>
+    </rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace; white-space: pre; }
+    .t  { fill: #d7dad8; font-size: 15px; }
+    .d  { fill: #6b7570; }
+    .g  { fill: #57f28b; }
+    .b  { font-weight: 700; }
+    .k  { fill: #57f28b; font-weight: 700; font-size: 15px; }
+    .art { fill: #57f28b; font-size: 15px; }
+    .in { opacity: 0; animation: in .35s ease-out forwards; }
+    .cursor { animation: blink 1s steps(1) infinite; animation-delay: 3.2s; opacity: 0; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .in, .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- window -->
+  <rect x="1" y="1" width="878" height="343" rx="14" fill="#0a0c0b" stroke="#1f2a24" stroke-width="2"/>
+  <rect x="1" y="1" width="878" height="343" rx="14" fill="url(#glow)"/>
+  <path d="M15 1h850a14 14 0 0 1 14 14v21H1V15A14 14 0 0 1 15 1z" fill="#111513"/>
+  <line x1="1" y1="36" x2="879" y2="36" stroke="#1f2a24" stroke-width="1.5"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text x="440" y="24" text-anchor="middle" class="d" font-size="13">attaqifa@github: ~</text>
+
+  <!-- $ neofetch -->
+  <text x="28" y="73" class="t"><tspan class="g b">attaqifa@github</tspan><tspan class="d">:~$</tspan></text>
+  <text x="200" y="73" class="t" clip-path="url(#type1)">neofetch</text>
+
+  <!-- ascii initials -->
+  <g style="animation-delay:1.3s" class="in">
+    <text x="34" y="148" class="art">    ___    ______</text>
+    <text x="34" y="168" class="art">   /   |  / ____/</text>
+    <text x="34" y="188" class="art">  / /| | / /_    </text>
+    <text x="34" y="208" class="art"> / ___ |/ __/    </text>
+    <text x="34" y="228" class="art">/_/  |_/_/       </text>
+  </g>
+
+  <!-- info -->
+  <text x="320" y="110" class="t in" style="animation-delay:1.5s"><tspan class="g b">attaqifa</tspan><tspan class="d">@</tspan><tspan class="g b">github</tspan></text>
+  <text x="320" y="130" class="d in" font-size="15" style="animation-delay:1.6s">──────────────────────</text>
+  <text x="320" y="156" class="t in" style="animation-delay:1.8s"><tspan class="k">name    </tspan>  Attaqi Fadhil Arifianto</text>
+  <text x="320" y="179" class="t in" style="animation-delay:1.95s"><tspan class="k">role    </tspan>  Informatics Engineering student</text>
+  <text x="320" y="202" class="t in" style="animation-delay:2.1s"><tspan class="k">campus  </tspan>  Politeknik Negeri Malang</text>
+  <text x="320" y="225" class="t in" style="animation-delay:2.25s"><tspan class="k">location</tspan>  Malang, Indonesia</text>
+  <text x="320" y="248" class="t in" style="animation-delay:2.4s"><tspan class="k">langs   </tspan>  TypeScript · JavaScript · PHP · Python</text>
+  <text x="320" y="271" class="t in" style="animation-delay:2.55s"><tspan class="k">status  </tspan>  <tspan class="g">●</tspan> open to internships</text>
+
+  <!-- palette blocks -->
+  <g class="in" style="animation-delay:2.8s">
+    <rect x="720" y="104" width="22" height="14" fill="#1f2a24"/>
+    <rect x="744" y="104" width="22" height="14" fill="#ff5f56"/>
+    <rect x="768" y="104" width="22" height="14" fill="#27c93f"/>
+    <rect x="792" y="104" width="22" height="14" fill="#ffbd2e"/>
+    <rect x="720" y="120" width="22" height="14" fill="#3b82f6"/>
+    <rect x="744" y="120" width="22" height="14" fill="#c084fc"/>
+    <rect x="768" y="120" width="22" height="14" fill="#57f28b"/>
+    <rect x="792" y="120" width="22" height="14" fill="#d7dad8"/>
+  </g>
+
+  <!-- idle prompt -->
+  <g class="in" style="animation-delay:3.0s">
+    <text x="28" y="317" class="t"><tspan class="g b">attaqifa@github</tspan><tspan class="d">:~$</tspan></text>
+  </g>
+  <rect class="cursor" x="200" y="304" width="9" height="17" fill="#57f28b"/>
+</svg>
